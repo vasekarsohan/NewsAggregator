@@ -1,0 +1,45 @@
+body.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+/* CARDS */
+
+body.dark-mode .card {
+    background-color: #1e1e1e;
+    color: white;
+}
+
+/* NAVBAR */
+
+body.dark-mode .navbar {
+    background-color: #000 !important;
+}
+
+/* INPUTS */
+
+body.dark-mode input,
+body.dark-mode select,
+body.dark-mode textarea {
+    background-color: #2b2b2b;
+    color: white;
+    border: 1px solid #555;
+}
+
+/* BUTTONS */
+
+body.dark-mode .btn-outline-dark {
+    color: white;
+    border-color: white;
+}
+
+body.dark-mode .btn-outline-dark:hover {
+    background-color: white;
+    color: black;
+}
+
+/* TEXT */
+
+body.dark-mode .text-muted {
+    color: #bbbbbb !important;
+}

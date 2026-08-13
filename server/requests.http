@@ -1,0 +1,90 @@
+POST http://localhost:5000/api/auth/register
+Content-Type: application/json
+
+{
+  "name": "Sohan",
+  "email": "sohan@gmail.com",
+  "password": "123456",
+  "preferences": "Technology,Sports,AI"
+}
+
+###
+POST http://localhost:5000/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "sohan@gmail.com",
+  "password": "123456"
+}
+
+###
+GET http://localhost:5000/api/news
+
+### For Category
+GET http://localhost:5000/api/news/category/technology
+
+### Search
+GET http://localhost:5000/api/news/search?q=AI
+
+
+###                 Bookmarks
+### Test Add Bookmark
+POST http://localhost:5000/api/bookmarks/add
+Content-Type: application/json
+
+{
+  "user_id": 1,
+  "title": "AI Revolution in 2026",
+  "description": "Artificial Intelligence is transforming industries rapidly.",
+  "image_url": "https://example.com/image.jpg",
+  "news_url": "https://example.com/news",
+  "category": "Technology"
+}
+
+### Test Get Bookmarks
+GET http://localhost:5000/api/bookmarks/1
+
+### Test Delete Bookmark
+DELETE http://localhost:5000/api/bookmarks/delete/7
+
+### Delet all bookmarks
+DELETE http://localhost:5000/api/bookmarks/clear/1
+
+
+###                     Watchlilst
+### Add Watchlist Topic
+POST http://localhost:5000/api/watchlist/add
+Content-Type: application/json
+
+{
+  "user_id": 1,
+  "topic": "Technology"
+}
+### Get Watchlist
+GET http://localhost:5000/api/watchlist/1
+
+### Delete Topic
+DELETE http://localhost:5000/api/watchlist/delete/7
+
+### Delete all Watchlist
+DELETE http://localhost:5000/api/watchlist/clear/1
+
+###                 Search History
+### Add Search History
+POST http://localhost:5000/api/search/add
+Content-Type: application/json
+
+{
+  "user_id": 1,
+  "keyword": "AI"
+}
+
+### Get Search History
+GET http://localhost:5000/api/search/1
+
+### Delete Search History
+DELETE http://localhost:5000/api/search/delete/3
+
+### Clear All Search History
+DELETE http://localhost:5000/api/search/clear/1
+
